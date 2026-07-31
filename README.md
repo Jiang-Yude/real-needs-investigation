@@ -98,9 +98,13 @@ real-needs-investigation/
 
 ---
 
-## 作者
+## 維護者
 
-**江江教練** ｜ 隱性知識提煉師、AI 應用規劃師
+江昱德（Jiang Yude）<br>
+隱性知識提煉師<br>
+AI 知識架構師
+
+- 知識官網：[jiangyude.com](https://jiangyude.com/)
 - Threads: [@jiang_yude_coach](https://www.threads.com/@jiang_yude_coach)
 - 方格子: [vocus.cc/user/@jiang-yude-coach](https://vocus.cc/user/@jiang-yude-coach)
 
